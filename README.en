@@ -1,0 +1,56 @@
+[🇪🇸 Leer en español](README.md)
+ 
+# Hi, I'm Daniel Guardia
+ 
+## Junior IT Technician (SMR, ASIR and DAM) | Linux · Networks · Monitoring
+ 
+Junior IT Technician based in Almería, Spain, with experience in first-level support and in operating business applications. I am building a homelab to practise system administration, backups and monitoring, and I document it step by step.
+ 
+**Skills**
+ 
+| Area | Technologies |
+| :--- | :--- |
+| **Systems** | Linux (Raspberry Pi OS / Debian), Docker (basic use) |
+| **Networks and services** | DNS with Pi-hole, syslog (rsyslog), home network configuration |
+| **Monitoring** | Uptime Kuma, Telegram alerts |
+| **Automation** | Bash, cron |
+| **Data and applications** | SQL, ERP operation |
+| **Documentation** | Git, GitHub, Markdown |
+ 
+---
+ 
+### Featured project
+ 
+#### [Homelab with a Raspberry Pi Zero 2 W](https://github.com/danigamer76/homelab)
+A DNS server and systems lab, documented step by step:
+* Pi-hole: version update and cleanup of domain lists.
+* Automated backups (script + cron) with a tested restore.
+* Monitoring with Uptime Kuma (Docker) and Telegram alerts.
+* Centralised logs with rsyslog, and fewer writes to the SD card with log2ram.
+ 
+> **Tech:** Linux, Bash, cron, Docker, Pi-hole, Uptime Kuma, rsyslog.
+ 
+---
+ 
+### Experience
+ 
+* **Leisure Technician and Customer Service** | *Ilusiona Almería* (2022 – present): monitoring equipment and solving operational incidents.
+* **Internship, ERP Management Assistant** | *Dragomar* (2023): operating the Ekron ERP and occasional SQL queries.
+* **Internship, Customer Support** | *UpDigital* (2016): diagnosing and repairing computers in a workshop.
+* **Graphic design and web support** | *ArcadeBits* (2019 – 2024): posters and a Shopify website.
+ 
+### Education
+ 
+* Higher Technician in Multiplatform Application Development (DAM), 2020 – 2023
+* Higher Technician in Network Systems Administration (ASIR), 2017 – 2019
+* Technician in Microcomputer Systems and Networks (SMR), 2014 – 2016
+ 
+### Right now
+ 
+* Practising more Linux and refreshing Java.
+ 
+### Contact
+ 
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:danielguardia76@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danielguardia76)
+ 
