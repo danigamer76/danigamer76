@@ -1,3 +1,5 @@
+[🇬🇧 Read in English](README.en.md)
+ 
 # Hola, soy Daniel Guardia
  
 ## Técnico IT Junior (SMR, ASIR y DAM) | Linux · Redes · Monitorización
@@ -51,6 +53,7 @@ Servidor DNS y laboratorio de sistemas, documentado paso a paso:
  
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:danielguardia76@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danielguardia76)
+ 
 
 <!--
 **danigamer76/danigamer76** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
